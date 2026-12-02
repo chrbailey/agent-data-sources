@@ -83,6 +83,7 @@ curl -s "https://www.techmeme.com/feed.xml" | grep -oP '(?<=<title>).*?(?=</titl
 | Name | Format | Frequency | Description |
 |------|--------|-----------|-------------|
 | **[Simon Willison's Weblog](https://simonwillison.net/)** | Atom | Daily | Prolific commentary on LLMs, developer tools, and AI policy from the Datasette creator. Feed: `https://simonwillison.net/atom/everything/` |
+| **[GeminiReset](https://geminireset.com/)** | RSS 2.0 | Event-driven | Public Gemini quota resets and changes for Google Antigravity, with source links. Feed: `https://geminireset.com/feed.xml` |
 | **[Import AI](https://jack-clark.net/)** | RSS | Weekly | Weekly newsletter on AI policy, research, and capabilities by Jack Clark (Anthropic co-founder). Feed: `https://jack-clark.net/feed/` |
 | **[AlphaSignal](https://alphasignal.ai/)** | RSS (Substack) | Weekly | Curated AI research and engineering newsletter. Feed: `https://alphasignal.substack.com/feed` |
 | **[Last Week in AI](https://lastweekin.ai/)** | RSS | Weekly | Comprehensive weekly roundup of AI news, research, and industry developments. Feed: `https://lastweekin.ai/feed` |
